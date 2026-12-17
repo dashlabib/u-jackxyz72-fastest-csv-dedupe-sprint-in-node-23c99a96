@@ -1,3 +1,5 @@
+"""Write a lean Node CSV-dedupe program to /output/entry.txt."""
+
 from pathlib import Path
 
 ENTRY = """// CSV dedupe: header once, first occurrence of each data row kept.
